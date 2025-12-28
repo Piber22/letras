@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#2d2d2d">
+    <meta name="description" content="Cronômetro para Jogo de Letras">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    <title>Jogo de Letras</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="flash-overlay" class="flash-overlay"></div>
+
+    <div class="container">
+        <div id="timer-display" class="timer-display">10</div>
+
+        <div id="message" class="message"></div>
+
+        <button id="point-btn" class="point-btn">
+            <span class="trophy-icon">🏆</span>
+            <span>PONTUOU!</span>
+        </button>
+
+        <div class="controls">
+            <button id="pause-btn" class="control-btn" title="Pausar">
+                <span id="pause-icon">⏸</span>
+            </button>
+            <button id="reset-btn" class="control-btn" title="Reiniciar">
+                <span>↻</span>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
